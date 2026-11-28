@@ -66,7 +66,7 @@ h3 { font-size: 19px; }
 .site-nav a.active { background: var(--gold); color: #241a05; font-weight: bold; }
 
 /* Hero */
-.hero { padding: 24px 0 8px; border-bottom: 2px solid var(--ink); margin-bottom: 20px; }
+.hero { padding: 24px 0 8px; margin-bottom: 8px; }
 .hero h1 { font-size: 40px; margin-bottom: 8px; }
 .big-figure { margin: 22px 0 12px; }
 .big-label { display: block; font-size: 14px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
@@ -75,6 +75,16 @@ h3 { font-size: 19px; }
 .month-progress { height: 10px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 5px; overflow: hidden; }
 .month-progress span { display: block; height: 100%; background: var(--green); }
 .progress-note { font-size: 15px; color: var(--muted); margin: 8px 0 0; }
+
+/* Ledger rule: a ruled-paper divider with the ledger mark, used under the hero. */
+.ledger-rule {
+  display: flex; align-items: center; gap: 12px; margin: 0 0 20px; color: var(--gold);
+}
+.ledger-rule::before, .ledger-rule::after {
+  content: ''; flex: 1; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  height: 4px;
+}
+.ledger-rule span { font-size: 20px; line-height: 1; }
 
 /* Cards */
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
@@ -213,4 +223,12 @@ table.tx { width: 100%; border-collapse: collapse; font-variant-numeric: tabular
   .env-row { grid-template-columns: 110px 1fr 90px; }
   .bars { height: 340px; }
   .legend { columns: 1; }
+  /* Transaction table becomes stacked cards on phone: no horizontal scroll. */
+  .tx thead { display: none; }
+  table.tx, .tx tbody, .tx tr, .tx td { display: block; width: 100%; }
+  .tx tr { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; padding: 6px 10px; }
+  .tx td { border-bottom: none; padding: 2px 0; }
+  .tx td::before { content: attr(data-label) ': '; font-weight: bold; color: var(--ink); }
+  .tx td:last-child::before { content: ''; }
+  .tx .num { text-align: left; }
 }

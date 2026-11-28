@@ -225,7 +225,7 @@
         var count = document.querySelector('.count');
         if (tbody) {
           tbody.innerHTML = fresh.visibleTx.map(function (t) {
-            return '<tr><td>' + shortDate(t.date) + '</td><td>' + esc(t.merchant) + '</td><td>' + esc(fresh.envelopeName(t.envelope)) + '</td><td class="num">' + money(t.amount) + '</td><td><button class="link-btn" data-delete="' + t.id + '" type="button">Delete</button></td></tr>';
+            return '<tr><td data-label="Date">' + shortDate(t.date) + '</td><td data-label="What">' + esc(t.merchant) + '</td><td data-label="Envelope">' + esc(fresh.envelopeName(t.envelope)) + '</td><td data-label="Amount" class="num">' + money(t.amount) + '</td><td><button class="link-btn" data-delete="' + t.id + '" type="button">Delete</button></td></tr>';
           }).join('') || '<tr><td colspan="5">Nothing matches — clear the search or pick another envelope.</td></tr>';
         }
         if (count) count.textContent = '(' + fresh.visibleTx.length + ' shown)';

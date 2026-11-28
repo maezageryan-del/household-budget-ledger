@@ -27,6 +27,7 @@ function viewDashboard(s) {
     <div class="month-progress"><span style="width:${pct(s.household.dayNow, s.household.monthDays)}%"></span></div>
     <p class="progress-note">${s.household.dayNow} of ${s.household.monthDays} days gone · savings rate ${s.savingsRate}% (target 15%)</p>
   </section>
+  <div class="ledger-rule" aria-hidden="true"><span>§</span></div>
   <section class="cards">
     <div class="card"><span class="card-label">Income</span><span class="card-num">${money(s.income)}</span>
       <span class="card-sub">Maya ${money0(4200)} · Jordan ${money0(2450)} · other ${money0(200)}</span></div>
@@ -94,10 +95,10 @@ function viewSpending(s) {
   const opts = s.envelopes.map((e) => `<option value="${e.id}" ${s.filter === e.id ? 'selected' : ''}>${esc(e.name)}</option>`).join('');
   const rows = s.visibleTx.map((t) => `
       <tr>
-        <td>${shortDate(t.date)}</td>
-        <td>${esc(t.merchant)}</td>
-        <td>${esc(s.envelopeName(t.envelope))}</td>
-        <td class="num">${money(t.amount)}</td>
+        <td data-label="Date">${shortDate(t.date)}</td>
+        <td data-label="What">${esc(t.merchant)}</td>
+        <td data-label="Envelope">${esc(s.envelopeName(t.envelope))}</td>
+        <td data-label="Amount" class="num">${money(t.amount)}</td>
         <td><button class="link-btn" data-delete="${t.id}" type="button">Delete</button></td>
       </tr>`).join('');
   return `
