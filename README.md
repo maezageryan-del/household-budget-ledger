@@ -1,6 +1,6 @@
 [![Bounty](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![Rank](https://make.fun/badge/maezageryan-del/household-budget-ledger/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![Reward](https://make.fun/badge/maezageryan-del/household-budget-ledger/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![Rank](https://make.fun/badge/best-household-budget-site-20261126-1457/maezageryan-del/household-budget-ledger/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard)
+[![Reward](https://make.fun/badge/best-household-budget-site-20261126-1457/maezageryan-del/household-budget-ledger/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 
 # The Family Ledger — a zero-based household budget
 
