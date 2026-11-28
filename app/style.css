@@ -66,11 +66,11 @@ h3 { font-size: 19px; }
 .site-nav a.active { background: var(--gold); color: #241a05; font-weight: bold; }
 
 /* Hero */
-.hero { padding: 36px 0 8px; border-bottom: 2px solid var(--ink); margin-bottom: 24px; }
-.hero h1 { font-size: 46px; margin-bottom: 10px; }
+.hero { padding: 24px 0 8px; border-bottom: 2px solid var(--ink); margin-bottom: 20px; }
+.hero h1 { font-size: 40px; margin-bottom: 8px; }
 .big-figure { margin: 22px 0 12px; }
 .big-label { display: block; font-size: 14px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
-.big-number { display: block; font-size: 72px; line-height: 1.05; color: var(--green); font-variant-numeric: tabular-nums; }
+.big-number { display: block; font-size: 60px; line-height: 1.05; color: var(--green); font-variant-numeric: tabular-nums; }
 .big-sub { display: block; font-size: 16px; color: var(--muted); margin-top: 4px; }
 .month-progress { height: 10px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 5px; overflow: hidden; }
 .month-progress span { display: block; height: 100%; background: var(--green); }

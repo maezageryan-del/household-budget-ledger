@@ -61,7 +61,7 @@ function drawBars(canvas, rows) {
   const rowH = (h - top - bottom) / rows.length;
   const barH = Math.min(11, (rowH - gap) / 2);
   const max = Math.max(1, ...rows.flatMap((r) => [r.planned, r.actual]));
-  const plotW = w - labelW - 8;
+  const plotW = w - labelW - 8 - 130; // leave room for the "$actual / $planned" label
   ctx.font = '12px Georgia, serif';
   rows.forEach((r, i) => {
     const y = top + i * rowH;
@@ -78,7 +78,9 @@ function drawBars(canvas, rows) {
     ctx.fillRect(labelW, y + (rowH - gap) / 2 + 1, aw, barH);
     ctx.fillStyle = '#5c5648';
     ctx.textAlign = 'left';
-    ctx.fillText(money0(r.actual) + ' / ' + money0(r.planned), labelW + Math.max(pw, aw) + 6, y + rowH / 2);
+    const label = money0(r.actual) + ' / ' + money0(r.planned);
+    const labelX = Math.min(labelW + Math.max(pw, aw) + 6, w - ctx.measureText(label).width - 4);
+    ctx.fillText(label, labelX, y + rowH / 2);
   });
   // legend
   ctx.fillStyle = '#d8cdb4'; ctx.fillRect(labelW, h - 14, 12, 8);
