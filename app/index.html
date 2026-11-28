@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Family Ledger — a zero-based household budget</title>
+<meta name="description" content="One household, one month, every cent accounted. A zero-based budget for the Alvarez household: plan, spending log, savings pots and a month-end review.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">§</span>
+      <span class="brand-text"><strong>The Family Ledger</strong><small>Zero-based household budget · November 2026</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/plan" data-route="plan">Plan</a>
+      <a href="#/spending" data-route="spending">Spending</a>
+      <a href="#/goals" data-route="goals">Pots</a>
+      <a href="#/review" data-route="review">Review</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p>The Family Ledger — a fictional household, real arithmetic. Income $6,850 · spent $5,376 · left $1,474 · pots $8,670.</p>
+    <p>Every figure on this site comes from its own ledger file. Changes you make are saved in this browser only.</p>
+    <button id="reset-ledger" type="button" class="link-btn">Reset the ledger to November 1</button>
+  </div>
+</footer>
+<script src="./data.js"></script>
+<script src="./format.js"></script>
+<script src="./charts.js"></script>
+<script src="./views.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
